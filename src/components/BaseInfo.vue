@@ -3,7 +3,6 @@
         <el-card class="box-card">
         <el-descriptions title="Base Info">
             <el-descriptions-item label="Name:">Zhang ZhangXuan</el-descriptions-item>
-            <el-descriptions-item label="Phone:">15959792707</el-descriptions-item>
         </el-descriptions>
         </el-card>
     </div>
